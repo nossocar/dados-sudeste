@@ -1,0 +1,1 @@
+{"seq":1,"data":"2026-12-22","resultado":"publicada","lidos":475214,"motivos":[],"segundos":432,"execucao":"https://github.com/nossocar/dados-sudeste/actions/runs/51182331652","publicacao":1,"manifesto":"fa39dba79b5a3756befb30d742cac174f0a99bc0e959cd37dea723a214bdc11d","anterior":"0000000000000000000000000000000000000000000000000000000000000000"}
